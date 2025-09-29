@@ -1,0 +1,74 @@
+M1 = list()
+M2 = list()
+M3 = list()
+c1 = 0
+c2 = 0
+c3 = 0
+n = 0
+while n < 10:
+    if n == 1:
+        M1.append(101)
+        c1 = c1 + 1
+        n = n + 1
+        continue
+    elif n == 4:
+        M2.append(404)
+        c2 = c2 + 1
+    else:
+        M1.append(n)
+        c1 = c1 + 1
+    n = n + 1
+
+i = 0
+while i < c1:
+    j = 0
+    lim = c2 + 3
+    while j < lim:
+        if j == 1 and i == 1:
+            j = j + 1
+            continue
+        if M1[i] + j > 50:
+            M3.append(M1[i] * 10 + j)
+            c3 = c3 + 1
+            break
+        M3.append(M1[i] * 2 + j)
+        c3 = c3 + 1
+        j = j + 1
+    i = i + 1
+
+
+if c1 > 1 and c3 > 1:
+    tmp = M1[1]
+    M1[1] = M3[1]
+    M3[1] = tmp
+
+k = 0
+while k < c2:
+    M2[k] = M2[k] + k * 2
+    k = k + 1
+
+M1.append(7777)
+c1 = c1 + 1
+M2.append(8888)
+c2 = c2 + 1
+M3.append(9999)
+c3 = c3 + 1
+
+i = 0
+while i < c1:
+    print(M1[i])
+    i = i + 1
+
+print(171717)
+
+i = 0
+while i < c2:
+    print(M2[i])
+    i = i + 1
+
+print(272727)
+
+i = 0
+while i < c3:
+    print(M3[i])
+    i = i + 1
